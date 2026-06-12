@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 export interface Profile {
   name: string;
@@ -51,12 +51,17 @@ interface AdminDrawerProps {
   onClose: () => void;
   data: PortfolioData;
   onUpdate: (newData: PortfolioData) => void;
+  onReset: () => void;
 }
 
-export default function AdminDrawer({ isOpen, onClose, data, onUpdate }: AdminDrawerProps) {
+export default function AdminDrawer({ isOpen, onClose, data, onUpdate, onReset }: AdminDrawerProps) {
   const [activeTab, setActiveTab] = useState<"profile" | "about" | "skills" | "projects" | "contacts">("profile");
 
   const [localData, setLocalData] = useState<PortfolioData>(data);
+
+  useEffect(() => {
+    setLocalData(data);
+  }, [data]);
 
   if (!isOpen) return null;
 
@@ -454,12 +459,18 @@ export default function AdminDrawer({ isOpen, onClose, data, onUpdate }: AdminDr
       </div>
 
       {/* Footer / Export */}
-      <div className="p-4 border-t border-secondary bg-[#161920] flex gap-3">
+      <div className="p-4 border-t border-secondary bg-[#161920] flex flex-col gap-2.5">
         <button
           onClick={handleExport}
-          className="flex-1 bg-primary hover:bg-opacity-90 text-white font-code py-2.5 rounded text-sm font-bold shadow hover-glow transition-all"
+          className="w-full bg-primary hover:bg-opacity-90 text-white font-code py-2.5 rounded text-sm font-bold shadow hover-glow transition-all"
         >
           Download portfolio-data.json
+        </button>
+        <button
+          onClick={onReset}
+          className="w-full border border-red-500/50 text-red-400 hover:bg-red-500/10 font-code py-2 rounded text-xs transition-all"
+        >
+          Reset to JSON Defaults
         </button>
       </div>
     </div>

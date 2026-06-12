@@ -1,59 +1,77 @@
 {
   "profile": {
-    "name": "Elias",
-    "title": "front-end developer",
-    "location": "Kyiv, Ukraine",
-    "bio": "I craft responsive websites where technologies meet creativity",
+    "name": "Lorion S. Ravindradasan",
+    "title": "AI/ML Engineer & Full-Stack Developer",
+    "location": "Colombo, Sri Lanka",
+    "bio": "Motivated Computer Science undergraduate with hands-on experience in software engineering, backend development, AI systems, and machine learning.",
     "avatar": "",
-    "quote": "With great power comes great electricity bill",
-    "quoteAuthor": "Dr. Who"
+    "quote": "Motivated to transform complex datasets and algorithms into intelligent user experiences.",
+    "quoteAuthor": "Lorion"
   },
   "contacts": {
-    "email": "elias@elias-dev.ml",
-    "discord": "!Elias#2519",
-    "github": "EliasDevis",
-    "linkedin": "",
+    "email": "lorionsr@example.com",
+    "discord": "Lorion#1234",
+    "github": "Lorion-S-Ravindradasan",
+    "linkedin": "lorion-s-ravindradasan",
     "twitter": ""
   },
   "about": {
     "paragraphs": [
-      "I’m a self-taught front-end developer based in Kyiv, Ukraine. I can develop responsive websites from scratch and raise them into modern user-friendly web experiences.",
-      "Transforming my creativity and knowledge into a website has been my passion for over a year. I have been helping various clients to establish their presence online.",
-      "I always strive to learn about the newest technologies and frameworks to deliver premium visual products."
+      "I’m a Computer Science undergraduate at Informatics Institute of Technology (affiliated with the University of Westminster, UK) with hands-on experience in software engineering, backend development, AI systems, and machine learning.",
+      "Proficient in building scalable web applications, RESTful APIs, chatbot systems, and predictive ML models using modern frameworks including Spring Boot, FastAPI, Next.js, and React.",
+      "Actively seeking internship opportunities in Software Engineering, AI/ML, Data Science, or Full-Stack Development to apply my skills and deliver high-impact solutions."
     ]
   },
   "skills": {
-    "Languages": ["TypeScript", "JavaScript", "Python"],
-    "Databases": ["PostgreSQL", "MongoDB", "Redis"],
-    "Tools": ["VSCode", "Figma", "Git", "Docker", "Nginx"],
-    "Other": ["HTML5", "CSS3", "Express", "React", "Next.js"]
+    "Languages & Frameworks": ["Python", "Java", "Spring Boot", "TypeScript", "JavaScript", "Golang", "React.js", "Next.js"],
+    "AI & Machine Learning": ["LangChain", "LangGraph", "Sentence-BERT", "Hugging Face", "PyTorch", "RAG", "Prompt Engineering"],
+    "Backend & Databases": ["FastAPI", "REST APIs", "Gradio", "SQLite", "MongoDB", "Supabase"],
+    "Tools & Platforms": ["Git", "GitHub", "Postman", "JUnit", "Linux", "Docker", "Nginx", "Ngrok"]
   },
   "projects": [
     {
       "id": "1",
-      "title": "ChertNodes",
-      "description": "Minecraft server hosting administration dashboard with real-time analytics, server console controls, and user management.",
-      "tags": ["React", "Express", "Node.js", "WebSockets"],
-      "githubRepo": "EliasDevis/datolite",
-      "liveUrl": "https://chertnodes.example.com",
+      "title": "PathFinder+",
+      "description": "AI-driven career guidance platform using FastAPI (backend) and Next.js (frontend) with NLP-based semantic search and personalized career path generation using Sentence-BERT.",
+      "tags": ["FastAPI", "Next.js", "Sentence-BERT", "Hugging Face"],
+      "githubRepo": "",
+      "liveUrl": "",
       "isFeatured": true
     },
     {
       "id": "2",
-      "title": "ProtectX",
-      "description": "Discord protection and security bot featuring anti-spam, anti-raid, and advanced moderation tools.",
-      "tags": ["Node.js", "Discord.js", "MongoDB"],
-      "githubRepo": "EliasDevis/kahoot-answers",
+      "title": "RoadsenseLK",
+      "description": "Road Anomaly Detection System utilizing a deep learning computer vision model (CNN) trained for 100 epochs to detect potholes, speed bumps, and road cracks, deployed on Streamlit and Hugging Face.",
+      "tags": ["Python", "CNN", "Computer Vision", "Streamlit", "Hugging Face"],
+      "githubRepo": "",
       "liveUrl": "",
       "isFeatured": true
     },
     {
       "id": "3",
-      "title": "Kahoot Answers",
-      "description": "A web browser extension and client-side tool to fetch Kahoot answers and check game metrics dynamically.",
-      "tags": ["HTML", "CSS", "JavaScript", "Extension"],
-      "githubRepo": "EliasDevis/kahoot-answers",
-      "liveUrl": "https://kahoot.example.com",
+      "title": "AI Finance Agent",
+      "description": "Intelligent budgeting assistant using the Groq API (Llama 3.1-8B) to generate personalized budgeting advice, with expense tracking, SQLite storage, and Gradio UI charts.",
+      "tags": ["Groq API", "Llama 3.1", "Gradio", "SQLite", "Data Viz"],
+      "githubRepo": "",
+      "liveUrl": "",
+      "isFeatured": true
+    },
+    {
+      "id": "4",
+      "title": "WhatsApp AI Chatbot",
+      "description": "AI-powered WhatsApp chatbot built with the Gemini API, TypeScript, and Ngrok, with MongoDB for order handling automation, menu queries, and restaurant operations.",
+      "tags": ["Gemini API", "TypeScript", "MongoDB", "Ngrok"],
+      "githubRepo": "",
+      "liveUrl": "",
+      "isFeatured": true
+    },
+    {
+      "id": "5",
+      "title": "LangChain Document Chatbot",
+      "description": "Document Q&A chatbot using LangChain, Streamlit, and the Gemini API with SBERT embeddings, dynamic document chunking, and fallback search methods.",
+      "tags": ["LangChain", "Gemini API", "Streamlit", "SBERT"],
+      "githubRepo": "",
+      "liveUrl": "",
       "isFeatured": true
     }
   ]
