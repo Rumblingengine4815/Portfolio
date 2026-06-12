@@ -1,0 +1,60 @@
+{
+  "profile": {
+    "name": "Elias",
+    "title": "front-end developer",
+    "location": "Kyiv, Ukraine",
+    "bio": "I craft responsive websites where technologies meet creativity",
+    "avatar": "",
+    "quote": "With great power comes great electricity bill",
+    "quoteAuthor": "Dr. Who"
+  },
+  "contacts": {
+    "email": "elias@elias-dev.ml",
+    "discord": "!Elias#2519",
+    "github": "EliasDevis",
+    "linkedin": "",
+    "twitter": ""
+  },
+  "about": {
+    "paragraphs": [
+      "I’m a self-taught front-end developer based in Kyiv, Ukraine. I can develop responsive websites from scratch and raise them into modern user-friendly web experiences.",
+      "Transforming my creativity and knowledge into a website has been my passion for over a year. I have been helping various clients to establish their presence online.",
+      "I always strive to learn about the newest technologies and frameworks to deliver premium visual products."
+    ]
+  },
+  "skills": {
+    "Languages": ["TypeScript", "JavaScript", "Python"],
+    "Databases": ["PostgreSQL", "MongoDB", "Redis"],
+    "Tools": ["VSCode", "Figma", "Git", "Docker", "Nginx"],
+    "Other": ["HTML5", "CSS3", "Express", "React", "Next.js"]
+  },
+  "projects": [
+    {
+      "id": "1",
+      "title": "ChertNodes",
+      "description": "Minecraft server hosting administration dashboard with real-time analytics, server console controls, and user management.",
+      "tags": ["React", "Express", "Node.js", "WebSockets"],
+      "githubRepo": "EliasDevis/datolite",
+      "liveUrl": "https://chertnodes.example.com",
+      "isFeatured": true
+    },
+    {
+      "id": "2",
+      "title": "ProtectX",
+      "description": "Discord protection and security bot featuring anti-spam, anti-raid, and advanced moderation tools.",
+      "tags": ["Node.js", "Discord.js", "MongoDB"],
+      "githubRepo": "EliasDevis/kahoot-answers",
+      "liveUrl": "",
+      "isFeatured": true
+    },
+    {
+      "id": "3",
+      "title": "Kahoot Answers",
+      "description": "A web browser extension and client-side tool to fetch Kahoot answers and check game metrics dynamically.",
+      "tags": ["HTML", "CSS", "JavaScript", "Extension"],
+      "githubRepo": "EliasDevis/kahoot-answers",
+      "liveUrl": "https://kahoot.example.com",
+      "isFeatured": true
+    }
+  ]
+}

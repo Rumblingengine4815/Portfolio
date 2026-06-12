@@ -1,26 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@300;400;500;700&display=swap');
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Default Theme: Slate (Original) */
+  --bg: #282c34;
+  --fg: #abb2bf;
+  --primary: #c778dd;
+  --secondary: #5c6370;
+  --border: #abb2bf;
+  --card-bg: #282c34;
+  --header-bg: rgba(40, 44, 52, 0.8);
+  --selection: #3e4451;
+  --accent-light: rgba(199, 120, 221, 0.1);
+}
+
+/* Theme classes */
+body.theme-obsidian {
+  --bg: #0d1117;
+  --fg: #c9d1d9;
+  --primary: #58a6ff;
+  --secondary: #8b949e;
+  --border: #30363d;
+  --card-bg: #161b22;
+  --header-bg: rgba(13, 17, 23, 0.8);
+  --selection: #21262d;
+  --accent-light: rgba(88, 166, 255, 0.1);
+}
+
+body.theme-cyberpunk {
+  --bg: #0c0f1d;
+  --fg: #00ffcc;
+  --primary: #ff0055;
+  --secondary: #3b4252;
+  --border: #ff0055;
+  --card-bg: #151830;
+  --header-bg: rgba(12, 15, 29, 0.8);
+  --selection: #2b304c;
+  --accent-light: rgba(255, 0, 85, 0.1);
+}
+
+body.theme-forest {
+  --bg: #16201a;
+  --fg: #e8ece9;
+  --primary: #52b788;
+  --secondary: #52796f;
+  --border: #2d6a4f;
+  --card-bg: #1b2e24;
+  --header-bg: rgba(22, 32, 26, 0.8);
+  --selection: #2d4a3e;
+  --accent-light: rgba(82, 183, 136, 0.1);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-border: var(--border);
+  --color-card-bg: var(--card-bg);
+  --font-fira: "Fira Code", monospace;
+  --font-sans: "Inter", sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scrollbar-width: thin;
+  scrollbar-color: var(--primary) var(--bg);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 3px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: "Inter", sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+  overflow-x: hidden;
+}
+
+/* Custom animations and designs */
+.font-code {
+  font-family: "Fira Code", monospace;
+}
+
+.pixel-border {
+  border: 1px solid var(--border);
+}
+
+.pixel-border-primary {
+  border: 1px solid var(--primary);
+}
+
+.hover-glow:hover {
+  box-shadow: 0 0 15px var(--accent-light);
+  transform: translateY(-2px);
+}
+
+.custom-transition {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Decorative grid pattern in background */
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  mask-image: radial-gradient(ellipse at center, black, transparent 70%);
+}
+
+/* Custom Dot drawing decorative */
+.decor-dot {
+  background-image: radial-gradient(var(--secondary) 1.5px, transparent 1.5px);
+  background-size: 8px 8px;
+}
+
+/* Pulsing accent */
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+    text-shadow: 0 0 8px var(--primary);
+  }
+}
+
+.pulse-glow {
+  animation: pulseGlow 2s infinite ease-in-out;
 }
